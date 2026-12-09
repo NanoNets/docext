@@ -16,6 +16,9 @@
   <a href="https://pypi.org/project/docext/">
     <img alt="PyPI - Version" src="https://img.shields.io/pypi/v/docext">
   </a>
+  <a href="https://coffeehouse.trailhq.com/open?repo=NanoNets/docext">
+    <img src="https://coffeehouse.trailhq.workers.dev/rooms/345e108c14e91a831111bac6/badge/SprGs_dsfHzS7j167J1H0K" alt="How many people are in this repo's coffeehouse room right now" />
+  </a>
 </p>
 
 <!-- ![Demo Docext](https://raw.githubusercontent.com/NanoNets/docext/main/assets/pdf2markdown.jpg) -->
