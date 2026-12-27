@@ -526,10 +526,8 @@ def grits_from_html(true_html, pred_html):
 
 
 def grits_from_df(true_df, pred_df):
-    """
-    Compute GriTS_Con and GriTS_Top for two dataframes.
-    """
-    return grits_from_html(true_df.to_html(), pred_df.to_html())
+    """Score column headers and cells, excluding pandas row labels."""
+    return grits_from_html(true_df.to_html(index=False), pred_df.to_html(index=False))
 
 
 if __name__ == "__main__":
